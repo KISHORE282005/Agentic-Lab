@@ -1,0 +1,28 @@
+﻿# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+
+# Environment / secrets
+.env
+.*db
+# IDE
+.vscode/
+.idea/
+
+# App data / outputs
+data/papers/*
+data/reports/*
+!data/papers/.gitkeep
+!data/reports/.gitkeep
+
+# Local logs
+*.log
+
+# Streamlit
+.streamlit/
